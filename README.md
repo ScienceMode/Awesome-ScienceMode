@@ -33,3 +33,5 @@ A curated list of awesome ScienceMode projects.
 * [P24/I24 Testsoftware](https://github.com/ScienceMode/ScienceMode_TestSoftware) by HasomedScience
 * [Combination of Capture2Go IMU and P24](https://github.com/nextroundwinner/Capture2Go_ScienceMode4) by dlaidig-ssn and nextroundwinner
 * [Combination of Lab Streaming Layer (LSL) and P24/I24](https://github.com/nextroundwinner/LSL_ScienceMode4) by nextroundwinner
+* [Biomedical signal acquisition, processing, feature extraction, and analysis for I24](https://github.com/ZuraizBaig/I24_Measurement_Module) by Zuraiz Baig
+* [Combination of Noraxon Ultium EMG and P24](https://github.com/nextroundwinner/NoraxonUltium_ScienceMode4) by nextroundwinner
